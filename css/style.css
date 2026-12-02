@@ -19,7 +19,7 @@ body{
 .menu a{
     display: block;
     padding: 0.5rem 1rem;
-    border-radius: 25%;
+    border-radius: 5%;
     color:#000000;
     text-decoration: none;
 }
@@ -33,13 +33,20 @@ body{
 .en-tete{
     margin: 0.75rem 1.5rem;
     padding:0.75rem 1.5rem;
-    background-color:rgb(255 255 255/0.25);
+    background-color:rgba(129, 124, 124, 0.2);
     display: flex;
     justify-content: space-between;
     align-items: center;
 }
+.en-tete a{
+    color: white;
+    font-weight: bold;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
 .menu a:hover{
     background-color: rgb(18, 204, 124);
+    transform: scale(1.06);
+    box-shadow: 0 9px 24px rgba(0, 0, 0, .4);
 }
 .Etapes{
     display: grid;
@@ -60,6 +67,12 @@ body{
     box-shadow: 0 5px 18px rgba(0, 0, 0, .2);
     transition: transform .2s ease, box-shadow .2s ease;
 }
+.img-Etape :hover, 
+.img-Etape :focus-visible{
+    transform: scale(1.06);
+    box-shadow: 0 9px 24px rgba(0, 0, 0, .4);
+}
+
 .message{
     display: flex;
     flex-direction: column;
