@@ -48,6 +48,24 @@ body{
     transform: scale(1.06);
     box-shadow: 0 9px 24px rgba(0, 0, 0, .4);
 }
+.phrase{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    max-width: 25ch;
+    margin: 20px;
+    height: 500px;
+    font-size: 2.25rem;
+    background-color: rgba(129, 124, 124, 0.2);;
+}
+.phrase p{
+    color: white;
+}
+.intro{
+    font-weight: bold;
+    color: white;
+}
+.intro span{
+    color: yellow;
+}
 .Etapes{
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -66,6 +84,10 @@ body{
     text-decoration: none;
     box-shadow: 0 5px 18px rgba(0, 0, 0, .2);
     transition: transform .2s ease, box-shadow .2s ease;
+    
+}
+.img-Etape img{
+    border: 5px solid white;
 }
 .img-Etape :hover, 
 .img-Etape :focus-visible{
@@ -91,4 +113,30 @@ body{
     font-size: 13px;
     font-weight: 700;
     line-height: 1.2;
+}
+video{
+    border-radius: 10%;
+    margin: 30px;
+}
+#semence{
+    display: flex;
+}
+#semence p{
+    border:1px solid white;
+    max-width: 15ch;
+    margin: 0 auto;
+    padding: 0 auto;
+    background-color: rgba(193, 188, 188, 0.601);
+    font-size: 2.5rem;
+    height:500px;
+    border-radius: 5%;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: white;
+}
+footer p{
+    background-color: gray;
+    text-align: center;
+    font-size: 20px;
+    background-size: cover;
+    height: 80px;
 }
