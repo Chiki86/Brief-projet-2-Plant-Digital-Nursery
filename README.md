@@ -21,11 +21,13 @@ Projet réalisé dans le cadre d'un salon de vulgarisation agricole, pour appren
 - Menu visuel des étapes, avec image et description
 - Une page par étape, avec une vidéo et un texte explicatif
 - Navigation « Précédent / Retour à l'accueil / Suivant »
+- Un menu déroulant sur Etapes
 
 ## Technologies
 
 - HTML5
 - CSS3
+-JavaScript
 
 ## Structure du projet
 
