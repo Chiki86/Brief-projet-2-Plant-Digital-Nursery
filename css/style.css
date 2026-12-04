@@ -8,6 +8,7 @@ body{
     background-size: cover;
     display: grid;
     gap: 10px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
 }
 .menu{
     list-style: none;
@@ -115,8 +116,33 @@ body{
     line-height: 1.2;
 }
 video{
-    border-radius: 10%;
+    border-radius: 50px;
     margin: 30px;
+    border: 10px solid white;
+    background-color: rgb(15, 13, 12);
+}
+main{
+    display: flex;
+    justify-content: space-between;
+    margin-right: 10px;
+}
+.btn {
+    background-color:rgba(193, 188, 188, 0.601) ;
+    border-radius: 50px;
+    padding: 15px;
+    align-self: flex-end;
+    
+}
+.btn a{
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    font-size: 2.5rem;
+    transition: transform .2s ease, box-shadow .2s ease;
+}
+.btn a:hover{
+    transform: scale(1.06);
+    box-shadow: 0 9px 24px rgba(0, 0, 0, .4);
 }
 #semence{
     display: flex;
@@ -166,4 +192,17 @@ footer p{
 .page-pager a:hover{
     transform: scale(1.06);
     box-shadow: 0 9px 24px rgba(0, 0, 0, .4);
+}
+.deroulant {
+  position: relative;   
+}
+
+.sous-menu {
+  display: none;       
+  position: absolute;             
+  min-width: 260px;
+  list-style: none;         
+}
+.sous-menu.visible {
+  display: block;
 }
