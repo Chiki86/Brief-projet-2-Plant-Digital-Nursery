@@ -126,8 +126,6 @@ video{
     margin: 30px;
     border: 10px solid white;
     background-color: rgb(15, 13, 12);
-    width: 100%;
-    height: auto;
 }
 main{
     display: flex;
@@ -231,6 +229,9 @@ footer {
     }
     main{
         flex-direction: column;
+    }
+    video{
+        width: calc(100% - 20px);
     }
     .btn{
         align-self: center;
