@@ -1,6 +1,7 @@
 *{
     margin: 0;
     padding: 0;
+    box-sizing: border-box;
 }
 body{
     background-image: url(../images/pim.jpg);
@@ -20,7 +21,7 @@ body{
 .menu a{
     display: block;
     padding: 0.5rem 1rem;
-    border-radius: 5%;
+     border-radius: 50px;
     color:#000000;
     text-decoration: none;
 }
@@ -30,6 +31,9 @@ body{
     text-decoration: none;
     color:#000000;
     gap:0.5rem;
+}
+footer{
+    height: auto;
 }
 .en-tete{
     margin: 0.75rem 1.5rem;
@@ -55,7 +59,7 @@ body{
     margin: 20px;
     height: 500px;
     font-size: 2.25rem;
-    background-color: rgba(129, 124, 124, 0.2);;
+    background-color: rgba(129, 124, 124, 0.2);
 }
 .phrase p{
     color: white;
@@ -89,6 +93,8 @@ body{
 }
 .img-Etape img{
     border: 5px solid white;
+    width: 100%;
+    height: auto;
 }
 .img-Etape :hover, 
 .img-Etape :focus-visible{
@@ -120,18 +126,21 @@ video{
     margin: 30px;
     border: 10px solid white;
     background-color: rgb(15, 13, 12);
+    width: 100%;
+    height: auto;
 }
 main{
     display: flex;
     justify-content: space-between;
     margin-right: 10px;
+    gap: 20px;
 }
 .btn {
-    background-color:rgba(193, 188, 188, 0.601) ;
     border-radius: 50px;
     padding: 15px;
     align-self: flex-end;
-    
+    list-style: none;
+    min-width: 400px;
 }
 .btn a{
     text-decoration: none;
@@ -139,9 +148,13 @@ main{
     font-weight: bold;
     font-size: 2.5rem;
     transition: transform .2s ease, box-shadow .2s ease;
+    background-color: rgba(14, 224, 67, 0.859);
+    border-radius: 50px;
+    transition: transform 0.25s ease-in-out;
 }
-.btn a:hover{
-    transform: scale(1.06);
+.btn :hover,
+.btn :focus-visible{
+    transform: scale(1.3);
     box-shadow: 0 9px 24px rgba(0, 0, 0, .4);
 }
 #semence{
@@ -154,10 +167,11 @@ main{
     padding: 10px;
     background-color: rgba(193, 188, 188, 0.601);
     font-size: 2.5rem;
-    height:500px;
+    height:auto;
     border-radius: 5%;
     font-family: Georgia, 'Times New Roman', Times, serif;
     color: white;
+    align-self: center;
 }
 h2{
     margin-left: 20px;
@@ -165,7 +179,7 @@ h2{
     font-family: Georgia, 'Times New Roman', Times, serif;
     color: white;
 }
-footer p{
+footer {
     background-color: gray;
     text-align: center;
     font-size: 20px;
@@ -200,9 +214,67 @@ footer p{
 .sous-menu {
   display: none;       
   position: absolute;             
-  min-width: 260px;
-  list-style: none;         
+  min-width: 240px;
+  list-style: none;       
 }
 .sous-menu.visible {
   display: block;
+}
+/*La responsive*/
+@media screen and (max-width:992px){
+    .en-tete{
+        flex-direction: column;
+        gap: 10px;
+    }
+    .menu{
+        flex-wrap: wrap;
+    }
+    main{
+        flex-direction: column;
+    }
+    .btn{
+        align-self: center;
+        text-align: center;
+    }
+    .Etapes{
+        grid-template-columns: repeat(2,1fr);
+        margin: 30px 20 px;
+    }
+    #semence{
+        flex-direction: column;
+        gap: 20px;
+    }
+}
+
+@media screen and (max-width :600px){
+    .en-tete{
+        margin: 0.5rem;
+        padding: 0.5rem;
+    }
+    .menu{
+        flex-direction: column;
+    }
+    .phrase{
+        max-width: none;
+        height: auto;
+        font-size: 1.5rem;
+    }
+    video{
+        width: calc(100% - 20px);
+    }
+    .btn a{
+        font-size: 1.5rem;
+    }
+    #semence p{
+        font-size: 1.25rem;
+    }
+    h2{
+        font-size: 1.6rem;
+        text-align: center;
+    }
+    .page-pager{
+        flex-wrap: wrap;
+        justify-content: center;
+        gap:10px;
+    }
 }
